@@ -37,12 +37,14 @@ For example
 ComponentKind=Resistor
 Footprint=THT
 ```
+Or a subcategory resistor
+```
+[Resistor]
+PowerRating=250mW
+Technology=metal film
+Tolerance=2%
+```
 
-Resistance, capacitance, inductance, zenervoltage values are parsed from the value field. Different notations are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values initially where formatted when matching them.
-Parameters can also originate from default values, like a 250mW powerrating of normal resistors.
-These values can be overruled by adding them as extra fields.
-
-
-
-
-
+Resistance, capacitance, inductance, zenervoltage values are parsed from the component name. Different notations are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values initially where formatted when matching them.
+Parameters can also originate from default category values, like a 250mW powerrating of normal resistors .
+These values can be overruled by adding them as extra Part Parameters.
