@@ -1,9 +1,9 @@
 # Introduction
-This repository is about a proof of concept in matching schema components in KiCad with a PartKeepr database. The proof of concept is realized in a few XML scripts. These scripts can be executed from within a single executabele develloped by me.
+This repository is about a proof of concept in matching schema components in KiCad with a PartKeepr database. The proof of concept is realized in a few XML scripts. These scripts can be executed from within a single executable developed by me.
 
-The reason why I've choosen this platform is mostly because I liked the challenge. Also all of the logic is within scripts and therefore customizable and expandable.
+The reason why I've chosen this platform is mostly because I liked the challenge. Also all of the logic is within scripts and therefore customizable and expandable.
 
-Interpreting schemacomponents specifications and stockcomponent specifications and matching both is heavely dependend on how information is structured. This proof of concept is about presize matching, with very little data entry burden.
+Interpreting schemacomponents specifications and stockcomponent specifications and matching both is heavily depended on how information is structured. This proof of concept is about precise matching, with very little data entry burden.
 
 ## Component specifications
 Different components can have different specifications that must be matched.
@@ -23,7 +23,7 @@ Within classes it is possible to have different component kinds, like unipolar a
 
 ## Collecting schema component specifications
 The component class of a component is mostly determined by its library identifier (Device:R for example).
-Resistance, capacitance, inductance, zenervoltage values are parsed from the value field. Differend notations are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values are formatted.
+Resistance, capacitance, inductance, zenervoltage values are parsed from the value field. Different notations are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values are formatted.
 Parameters can also originate from default values, like a 250mW powerrating of normal resistors.
 These values can be overruled by adding them as extra fields.
 
@@ -32,11 +32,13 @@ The component class of a component in PartKeepr is mostly determined by a the ca
 This information must be added to the description of such a category (or one of its ancestors).
 For example
 
-`[Resistor]`
-`ComponentKind=Resistor`
-`Footprint=THT`
+```
+[Resistor]
+ComponentKind=Resistor
+Footprint=THT
+```
 
-Resistance, capacitance, inductance, zenervoltage values are parsed from the value field. Differend notations are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values are formatted.
+Resistance, capacitance, inductance, zenervoltage values are parsed from the value field. Different notations are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values initially where formatted when matching them.
 Parameters can also originate from default values, like a 250mW powerrating of normal resistors.
 These values can be overruled by adding them as extra fields.
 
