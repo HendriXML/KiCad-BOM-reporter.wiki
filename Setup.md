@@ -22,6 +22,12 @@ Setup a ODBC link using the installed OleDB provider to your MariaDB/MySQL datab
 Alternative ways of connecting are possible, only a valid connectionstring needs to be provided. The main script has a inifile section for it.
 
 
+## Configuration of PartKeepr
+The scripts shows in a second report tab what parts specifications are read. These specification can be enhanced by:
+
+* Adding inifile sections to the description of the category
+* Adding stringValues to partparameters
+
 ## Startup from KiCad 5.0
 KiCad expects a console application, so we start it via cmd.exe
 
