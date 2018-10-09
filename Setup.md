@@ -17,7 +17,7 @@
 Install a OleDB Provider, for my database server I needed a driver from this location:
 [https://downloads.mariadb.com/Connectors/odbc/connector-odbc-3.0.6/](https://downloads.mariadb.com/Connectors/odbc/connector-odbc-3.0.6/)
 
-Setup a ODBC link using the installed OleDB provider, best name it: PartKeepr
+Setup a ODBC link using the installed OleDB provider to your MariaDB/MySQL database, best name it: PartKeepr
 
 Alternative ways of connecting are possible, only a valid connectionstring needs to be provided. The main script has a inifile section for it.
 
