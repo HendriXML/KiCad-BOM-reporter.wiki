@@ -50,15 +50,15 @@ Parameters can also originate from default category values, like a 250mW powerra
 These values can be overruled by adding them as extra Part Parameters.
 
 ## Schema component and stock component matching
-While reading schema components and stock components both are handled in a simular way. For each component it’s specification class is determined by reading the data into a specification of such a class and the asking the specification if it’s valid or not. More special specification classes are tried before the more generic.
+Schema components and stock components both are handled in a simular way. For each component it’s specification class is determined by reading the data into a specification of such a class and the asking the specification if it’s valid or not. More special specification classes are tried before the more generic.
 In this way available data can be treated differently in each class. 
-To the valid specification the schema or stock component is added. These components don’t have specification data. Only instance like data such as a designator or a stock location.
+To the valid specification the schema or stock component is added. These components don’t have specification data, only instance like data such as a designator or a stock location.
 Then the specification is added to the list belonging to it’s specification class. So resistor specifications are seperate from capacitor specifications.
 
 
 The next step is bundle identical specifications, this is done by first sorting the list and then walking trough it. If a specification is the same as the previous one, the components are moved and the specification is removed.
 
-At this point schema specifications and stock specifications are in seperate but very simular lists. This is needed because while matching stock specifications they don’t need to be identical to a schema specification. For some specification criteria it might be better. (Better tolerances, poweratings etc.).
+At this point schema specifications and stock specifications are in seperate but very simular lists. This is needed because when matching stock specifications they don’t need to be identical to a schema specification. For some specification criteria better is allowed. (Better tolerances, poweratings etc.).
 
 The next step is to match each schema specification to each stock specification. If they match than add (but not move) the stock component to the schema specification. (Stock components might match multiple times with schema specifications). Some critera that must match exactly are indexed to speed up the process.
 
