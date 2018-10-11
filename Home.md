@@ -48,3 +48,12 @@ Tolerance=2%
 Resistance, capacitance, inductance, zenervoltage values are parsed from the component name. Different notations are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values initially where formatted when matching them.
 Parameters can also originate from default category values, like a 250mW powerrating of normal resistors .
 These values can be overruled by adding them as extra Part Parameters.
+
+## Schema component and stock component matching
+While reading schema components and stock components both are handled in a simular way. For each component it’s specification class is determined by reading the data into a specification of such a class and the asking the specification if it’s valid or not. More special specification classes are tried before the more general.
+In this way available data can be treated differently in each class. 
+To the valid specification the schema or stock component is added. These components don’t have specification data. Only more instance like data such as a designator or a stock location.
+Then the specification is added to the list belonging to it’s specification class. So resistor specifications are seperste from capacitor specifications.
+
+
+
