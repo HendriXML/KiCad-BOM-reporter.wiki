@@ -60,7 +60,7 @@ The next step is bundle identical specifications, this is done by first sorting 
 
 At this point schema specifications and stock specifications are in seperate but very simular lists. This is needed because while matching stock specifications they don’t need to be identical to a schema specification. For some specification criteria it might be better. (Better tolerances, poweratings etc.).
 
-The next step is to match each schema specification to each stock specification. If they match than add (but not move) the stock component to the schema specification. (Stockcomponent might match multiple times with schema specifications). Some critera that must match exactly are indexed to speed up the process.
+The next step is to match each schema specification to each stock specification. If they match than add (but not move) the stock component to the schema specification. (Stock components might match multiple times with schema specifications). Some critera that must match exactly are indexed to speed up the process.
 
 After these steps we end up with categorized and bundled specifications which contain schema components and their matching stock components.
 
