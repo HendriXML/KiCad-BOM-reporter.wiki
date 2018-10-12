@@ -50,14 +50,14 @@ Parameters can also originate from default category values, like a 250mW powerra
 These values can be overruled by adding them as extra Part Parameters.
 
 ## Schema component and stock component matching
-Schema components and stock components both are handled in a simular way. For each component it’s specifications class is determined by reading the data into a specifications object of such a class and the asking the object if it’s valid or not. More special specifications classes are tried before the more generic.
+Schema components and stock components both are handled in a similar way. For each component it’s specification class is determined by reading the data into a specification object of such a class and the asking the object if it’s valid or not. More special specification classes are tried before the more generic.
 (In this way available data can be treated differently in each class, without outside knowledge on how.)
-The first valid specifications object of the schema or stock component is added to the list belonging to it’s specifications class (so resistors are seperated from capacitors). These components don’t have specification data, only “instance data” such as a designator or a stock location.
+The first valid specification object of the schema or stock component is added to the list belonging to it’s specification class (so resistors are seperated from capacitors). These components don’t have specification data, only “instance data” such as a designator or a stock location.
 
-The next step is bundle identical specifications objects, this is done by first sorting the list and then walking trough it. If a specifications object is the same as the previous one, the components are moved and the identical specifications object is removed.
+The next step is bundle identical specifications, this is done by first sorting the list and then walking trough it. If a specification object is the same as the previous one, the components are moved and the identical specification object is removed.
 
-At this point schema specifications objects and stock specifications objects are still in seperate but very simular lists. This is required because when matching stock specifications to schema specifications they don’t need to be identical. For some specification criteria better values are allowed. (Better tolerances, poweratings etc.).
+At this point schema specifications and stock specifications are still in seperate but very similar lists. This is required because when matching stock specifications to schema specifications they don’t need to be identical. For some specification requirements better values are allowed. (Better tolerances, poweratings etc.).
 
-The next step is to match each schema specifications object to each stock specifications object. If they match than add (but not move) the stock component to the schema specifications object. (Stock components might match multiple times with schema specifications). Some critera that must match exactly can be indexed to speed up the process.
+The next step is to match each schema specification to each stock specification. If they match than add (but not move) the stock component to the schema specification. (Stock components might match multiple times with schema specifications). Some critera that must match exactly can be indexed to speed up the process.
 
-After these steps we end up with categorized and bundled specifications objects which contain schema components and their matching stock components.
+After these steps we end up with categorized and bundled specifications which contain schema components and their matching stock components.
