@@ -52,9 +52,7 @@ These values can be overruled by adding them as extra Part Parameters.
 ## Schema component and stock component matching
 Schema components and stock components both are handled in a simular way. For each component it’s specifications class is determined by reading the data into a specifications object of such a class and the asking the object if it’s valid or not. More special specifications classes are tried before the more generic.
 (In this way available data can be treated differently in each class, without outside knowledge on how.)
-The first valid specifications object of the schema or stock component is added. These components don’t have specification data, only “instance data” such as a designator or a stock location.
-Then the specifications object is added to the list belonging to it’s specifications class. So resistor specifications are seperate from capacitor specifications.
-
+The first valid specifications object of the schema or stock component is added to the list belonging to it’s specifications class (so resistors are seperated from capacitors). These components don’t have specification data, only “instance data” such as a designator or a stock location.
 
 The next step is bundle identical specifications objects, this is done by first sorting the list and then walking trough it. If a specifications object is the same as the previous one, the components are moved and the identical specifications object is removed.
 
