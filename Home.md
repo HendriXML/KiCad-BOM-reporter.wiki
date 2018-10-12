@@ -6,7 +6,7 @@ The reason why I've chosen this platform is mostly because I liked the challenge
 Interpreting schemacomponents specifications and stockcomponent specifications and matching both is heavily depended on how information is structured. This proof of concept is about precise matching, with very little data entry burden.
 
 ## Component specifications
-Different components can have different specifications that must be matched.
+Different components can have different requirements that must be matched.
 For example:
 * a resistor has a resistance value, a minimal power rating, a footprint.
 * a capacitor has a capacitance value, a minimal voltage rating, a footprint.
@@ -46,7 +46,7 @@ Tolerance=2%
 ```
 
 Resistance, capacitance, inductance, zenervoltage values are parsed from the component name. Different notations are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values initially where formatted when matching them.
-Parameters can also originate from default category values, like a 250mW powerrating of normal resistors .
+Requirements can also originate from category values, like a 250mW powerrating of normal resistors .
 These values can be overruled by adding them as extra Part Parameters.
 
 ## Schema component and stock component matching
@@ -56,8 +56,8 @@ The first valid specification object of the schema or stock component is added t
 
 The next step is bundle identical specifications, this is done by first sorting the list and then walking trough it. If a specification object is the same as the previous one, the components are moved and the identical specification object is removed.
 
-At this point schema specifications and stock specifications are still in seperate but very similar lists. This is required because when matching stock specifications to schema specifications they don’t need to be identical. For some specification requirements better values are allowed. (Better tolerances, poweratings etc.).
+At this point schema specifications and stock specifications are still in seperate but very similar lists. This is required because when matching schema specifications to stock specifications they don’t need to be identical. For some specification requirements better values are allowed. (Better tolerances, poweratings etc.).
 
-The next step is to match each schema specification to each stock specification. If they match than add (but not move) the stock component to the schema specification. (Stock components might match multiple times with schema specifications). Some critera that must match exactly can be indexed to speed up the process.
+The next step is to match each schema specification with each stock specification of the same specification class. If they match than add (but not move) the stock component to the schema specification. (Stock components might match multiple times with schema specifications). Requirements that must match exactly can be indexed to speed up the process.
 
 After these steps we end up with categorized and bundled specifications which contain schema components and their matching stock components.
