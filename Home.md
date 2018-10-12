@@ -47,7 +47,7 @@ Tolerance=2%
 
 Resistance, capacitance, inductance, zenervoltage values are parsed from the component name. Different notations are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values initially where formatted when matching them.
 Requirements can also originate from category values, like a 250mW powerrating of normal resistors .
-These values can be overruled by adding them as extra Part Parameters.
+These values can be overruled by adding them as extra Part Parameters. Tekst parameters and numeric parameters are both supported. From numeric parameters the nominal value, the prefix and the unit are used to create a tekst value, which will be processed the standard way.
 
 ## Schema component and stock component matching
 Schema components and stock components both are handled in a similar way. For each component it’s specification class is determined by reading the data into a specification object of such a class and the asking the object if it’s valid or not. More special specification classes are tried before the more generic.
