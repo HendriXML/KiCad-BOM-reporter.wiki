@@ -26,7 +26,7 @@ Alternative ways of connecting are possible, only a valid connectionstring needs
 The scripts shows in a second report tab what parts specifications are read. These specification can be enhanced by:
 
 * Adding inifile sections to the description of the category
-* Adding partparameters (Tekst or Nominal value)
+* Adding partparameters (tekst or nominal value)
 
 ## Startup from KiCad 5.0
 KiCad expects a console application, so we start it via cmd.exe
