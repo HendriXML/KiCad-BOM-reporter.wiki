@@ -3,7 +3,7 @@ This repository is about a proof of concept in matching schema components in KiC
 
 The reason why I've chosen this platform is mostly because I liked the challenge. Also all of the logic is within scripts and therefore customizable and expandable.
 
-Interpreting schemacomponents specifications and stockcomponent specifications and matching both is heavily depended on how information is structured. This proof of concept is about precise matching, with very little data entry burden.
+Interpreting schema components specifications and stock component specifications and matching both is heavily depended on how information is structured. This proof of concept is about precise matching, with very little data entry burden.
 
 ## Component specifications
 Different components can have different requirements that must be matched.
