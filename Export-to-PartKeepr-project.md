@@ -1,17 +1,18 @@
 # Export to PartKeepr project
 In the config section of the tool it is possible to set a ExportProjectID value to the id of an existing project.
-```
-[Settings]
-ExportProjectID=2
-```
 To find such an id, it is possible to set this key to a ? first like:
 ```
 [Settings]
 ExportProjectID=?
 ```
-When the script is now run (don't reload, that will also reload the config values) the PartKeepr projects with corresponding id's will be reported.
+When the script is now run (don't reload, that will also reload the config values) the PartKeepr projects with corresponding id's will be reported. Set the right id in the following way:
 
-When the script is run with a valid id, a task selection will show.
+```
+[Settings]
+ExportProjectID=2
+```
+
+When the script is now run, a task selection will show.
 ![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/ProjectListTasks.png)
 
 For each schema specification one or more task can be selected, which will create part items in the PartKeepr project.
