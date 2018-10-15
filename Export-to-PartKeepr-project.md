@@ -18,7 +18,7 @@ ExportProjectID=2
 When the script is now run, a task selection will show.
 ![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/ProjectListTasks.png)
 
-For each schema specification one or more task can be selected, which will create part items in the PartKeepr project.
+For each schema component group (same specification) one or more task can be selected, which will create part items in the PartKeepr project.
 ![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/ProjectListPartKeepr.png)
 
 There is also the possibility to remove some or all previous items from the PartKeepr project.
