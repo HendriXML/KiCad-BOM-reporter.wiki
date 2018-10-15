@@ -5,7 +5,9 @@ To find such an id, it is possible to set this key to a ? first like:
 [Settings]
 ExportProjectID=?
 ```
-When the script is now run (don't reload, that will also reload the config values) the PartKeepr projects with corresponding id's will be reported. Set the right id in the following way:
+When the script is now run (don't reload, that will also reload the config values) the PartKeepr projects with corresponding id's will be reported. 
+![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/ProjectsPartKeepr.png)
+Set the right id in the following way:
 
 ```
 [Settings]
