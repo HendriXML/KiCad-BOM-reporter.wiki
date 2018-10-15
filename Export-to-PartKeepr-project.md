@@ -1,5 +1,5 @@
 # Export to PartKeepr project
-In the configsection of the tool it is possible to set a ExportProjectID value to the id of an existing project.
+In the config section of the tool it is possible to set a ExportProjectID value to the id of an existing project.
 ```
 [Settings]
 ExportProjectID=2
