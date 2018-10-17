@@ -1,9 +1,11 @@
 # Introduction
 This repository is about a working proof of concept in matching schema components in KiCad with a PartKeepr database. The proof of concept is realized in a few XML scripts. These scripts can be executed from within a single executable developed by me.
 
+It is fast and easy to setup.
+
 The reason why I've chosen this platform is mostly because I liked the challenge. Also all of the logic is within scripts and therefore customizable and expandable.
 
-Interpreting schema components specifications and stock component specifications and matching both is heavily depended on how information is structured. This proof of concept is about precise matching, with very little data entry burden.
+This proof of concept is about precise matching, with very little data entry burden.
 
 ## Component specifications
 Different components can have different requirements that must be matched.
