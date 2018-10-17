@@ -23,7 +23,7 @@ Alternative ways of connecting are possible, only a valid connectionstring needs
 
 
 ## Configuration of PartKeepr
-The scripts shows in a second report tab what parts specifications are read. These specification can be enhanced by:
+The scripts shows in one of the report tabs what parts specifications are read. These specification can be enhanced by:
 
 * Adding inifile sections to the description of the category
 * Adding partparameters (text or nominal value)
