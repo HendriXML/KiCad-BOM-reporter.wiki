@@ -44,4 +44,4 @@ Componentkinds are defined and mapped with library symbols (Key) in script: Scri
       </Block>
     </Procedure>
 ```
-With this setup the componentkind from KiCad schema symbols can be found, without setting it as a field value. Some component classes accept/manage multiple componentkinds.  
+With this setup the componentkind from KiCad schema symbols can be found, without setting it as a field value. Some component classes accept/manage multiple componentkinds.
