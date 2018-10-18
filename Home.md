@@ -1,11 +1,9 @@
 # Introduction
-This repository is about matching schema components in KiCad with a PartKeepr database. This is realized in a few XML scripts to keep it maintainable. These scripts can be executed from within a single executable developed by me.
+This repository is about matching schema components in KiCad with stock components in a PartKeepr database. This is realized in a few XML scripts to keep it maintainable. These scripts can be executed from within a single executable developed by me. The tool also delivers the possiblity to add the components to a PartKeepr project.
 
-It is fast and easy to setup.
+The reason why I've chosen this platform is because I liked the challenge. Also all of the logic is within scripts and therefore customizable and expandable.
 
-The reason why I've chosen this platform is mostly because I liked the challenge. Also all of the logic is within scripts and therefore customizable and expandable.
-
-The scripts are about precise matching, with very little data entry burden. I will explain how this is realised.
+The total setup about precise matching, with very little data entry burden. I will explain how this is realised.
 
 ## Component specifications
 Different components can have different requirements that must be matched.
