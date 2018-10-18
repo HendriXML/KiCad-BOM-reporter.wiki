@@ -24,13 +24,13 @@ These differences are implemented by the following specification classes:
 Within classes it is possible to have different component kinds, like unipolar and bipolar capacitors. 
 
 ## Collecting schema component specifications
-The component class of a component is mostly determined by its library identifier (Device:R for example).
-Resistance, capacitance, inductance, zenervoltage values are parsed from the value field. Different notations are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values are formatted.
+The componentkind (and supporting component class) of a schema component is mostly determined by its library identifier (Device:R for example).
+Resistance, capacitance, inductance, zenervoltage values are parsed from the value field. Different formats are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values are formatted.
 Parameters can also originate from default values, like a 250mW powerrating of normal resistors.
 These values can be overruled by adding them as extra fields.
 
 ## Collecting stock component specifications from PartKeepr
-The component class of a component in PartKeepr is mostly determined by a the category it has been assigned to.
+The componentkind (and supporting component class) of a component in PartKeepr is mostly determined by the category it has been assigned to.
 This information must be added to the description of such a category (or one of its ancestors).
 For example
 
