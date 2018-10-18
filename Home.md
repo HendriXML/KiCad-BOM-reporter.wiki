@@ -1,11 +1,11 @@
 # Introduction
-This repository is about a working proof of concept in matching schema components in KiCad with a PartKeepr database. The proof of concept is realized in a few XML scripts. These scripts can be executed from within a single executable developed by me.
+This repository is about matching schema components in KiCad with a PartKeepr database. This is realized in a few XML scripts to keep it maintainable. These scripts can be executed from within a single executable developed by me.
 
 It is fast and easy to setup.
 
 The reason why I've chosen this platform is mostly because I liked the challenge. Also all of the logic is within scripts and therefore customizable and expandable.
 
-This proof of concept is about precise matching, with very little data entry burden.
+The scripts are about precise matching, with very little data entry burden. I will explain how this is realised.
 
 ## Component specifications
 Different components can have different requirements that must be matched.
@@ -24,7 +24,7 @@ These differences are implemented by the following specification classes:
 Within classes it is possible to have different component kinds, like unipolar and bipolar capacitors. 
 
 ## Collecting schema component specifications
-The componentkind (and corresponding component class) of a schema component is mostly determined by its library identifier (Device:R for example).
+The componentkind (and corresponding component class) of a schema component is mostly determined from its library identifier (Device:R for example).
 Resistance, capacitance, inductance, zenervoltage values are parsed from the value field. Different formats are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values are formatted.
 Parameters can also originate from default values, like a 250mW powerrating of normal resistors.
 These values can be overruled by adding them as extra fields.
