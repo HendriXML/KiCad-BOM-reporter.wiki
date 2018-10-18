@@ -1,6 +1,6 @@
 # Setup - fields
 ## Field definitions
-Component kinds are defined and mapped with library symbols (Key) in script: Script.Common.Electronics\BOM classes.xml
+Componentkinds are defined and mapped with library symbols (Key) in script: Script.Common.Electronics\BOM classes.xml
 
  ```xml
     <Procedure Identifier="InitSymbolComponentKindIndex">
@@ -44,4 +44,4 @@ Component kinds are defined and mapped with library symbols (Key) in script: Scr
       </Block>
     </Procedure>
 ```
-With this setup the componentkind from KiCad schema symbols can be found, without setting it as a field value. Some component classes accept/manage multiple componentkinds.  
+With this setup the componentkind from KiCad schema symbols can be found, without setting it as a field value. Some component classes accept/manage multiple components componentkinds.  
