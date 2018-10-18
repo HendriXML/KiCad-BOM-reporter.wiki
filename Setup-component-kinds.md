@@ -1,6 +1,6 @@
 # Setup - fields
 ## Field definitions
-Componentkinds are defined and mapped with library symbols (Key) in script: Script.Common.Electronics\BOM classes.xml
+Component kinds are defined and mapped with library symbols (Key) in script: Script.Common.Electronics\BOM classes.xml
 
  ```xml
     <Procedure Identifier="InitSymbolComponentKindIndex">
