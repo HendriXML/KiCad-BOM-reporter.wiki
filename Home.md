@@ -3,7 +3,7 @@ This repository is about matching schema components in KiCad with stock componen
 
 The reason why I've chosen this platform is because I liked the challenge. Also all of the logic is within scripts and therefore customizable and expandable.
 
-The total setup about precise matching, with very little data entry burden. I will explain how this is realised.
+The total setup about precise matching, with very little data entry burden. Also specifications in reports are enhanced with calculated information, like the e-serie of values and what the maximum voltage or amperage a resistor can take. I will explain how this is realised.
 
 ## Component specifications
 Different components can have different requirements that must be matched.
