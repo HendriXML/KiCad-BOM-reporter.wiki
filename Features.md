@@ -1,4 +1,6 @@
 * allow coarse or fine matching, depending on how many component requirement are added in KiCad
 * display of E-series, see at a glance how general or special values are
+* display of max voltage and max current of resistors when powerrating is know.
+* display of max current of zenerdiodes when powerrating is know
 * import matched stock components in a PartKeepr project
 * share values between components in PartKeepr categories
