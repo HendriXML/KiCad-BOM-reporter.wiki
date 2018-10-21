@@ -14,3 +14,6 @@
 
 ## PartKeepr project result
 ![BOM](https://raw.githubusercontent.com/wiki/HendriXML/KiCad-BOM-reporter/Images/ProjectListPartKeepr.png)
+
+## Enhanced specifications
+![BOM](https://raw.githubusercontent.com/wiki/HendriXML/KiCad-BOM-reporter/Images/EnhancedSpecification.png)
