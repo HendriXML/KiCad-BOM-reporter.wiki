@@ -54,9 +54,13 @@ When this tab is activated, the user has the possibility to select task which wi
 
 ## Command line options
 ```
-XmlScriptInterpreter.exe <scriptfile> <options>
+XmlScriptInterpreter.exe <script-file> <options>
 
 Options:
-/var <variablename> <variablevalue>
-/ReportDirectory <directoryname>
+/Var <variablename> <variablevalue>
+/ReportPath <directoryname>
+/AltConfig <ini-file>
+/Execute
+/CloseOnTerminate
+/ShutDownOnTerminate
 ```
