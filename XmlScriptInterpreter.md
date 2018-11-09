@@ -1,6 +1,7 @@
 # XmlScriptInterpreter
 
 ## User interface
+![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/XmlScriptInterpreter.png)
 
 ### Select file... - button
 Allows you to select an load a script file. Another way to to do this is to drag ‘n drop a script file on the form. Loading isn’t possible if a script is already running.
