@@ -58,8 +58,8 @@ When this tab is activated, the user has the possibility to select task which wi
 XmlScriptInterpreter.exe <script-file> <options>
 
 Options:
-/Var <variablename> <variablevalue>
-/ReportPath <directoryname>
+/Var <variable name> <variable value>
+/ReportPath <directory name>
 /AltConfig <ini-file>
 /Execute
 /CloseOnTerminate
