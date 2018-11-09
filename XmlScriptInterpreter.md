@@ -1,0 +1,62 @@
+# XmlScriptInterpreter
+
+## User interface
+
+### Select file... - button
+Allows you to select an load a script file. Another way to to do this is to drag ‘n drop a script file on the form. Loading isn’t possible if a script is already running.
+
+### Load - button
+Loads or reloads a script file.
+
+### Load and execute - button
+Loads or reloads a script file, and execute it in one action.
+
+### Execute (resume) - button
+Executes a script. Or when the script is suspended, resumes it.
+
+### Terminate - button
+Sets a flag which can be checked in the script. Lengthly operations can be requested to be canceled this way.
+
+### Optimize - checkbox
+When checked expressions will (partly) be resolved at loading time.
+
+### Simulation mode - checkbox
+The state of this checkbox can be read with the IsSimulation function. When checked the script might not make real changes.
+
+### Verbose logging - checkbox
+The state of this checkbox can be read with the IsVerbose function. When checked the script might output more information.
+
+### Close after execute - checkbox
+When checked the application will end, when the script is done.
+information.
+
+### Close Windows after execute - checkbox
+When checked Windows will shutdown, when the script is done. This is done without asking the user to save unsaved document etc.
+
+### Pause - checkbox
+The state of this checkbox can be read with the IsPaused function. When checked the script might pause at certain points in the script.
+
+### Debug - checkbox
+The state of this checkbox can be read with the IsDebugging function. When checked the script might change it’s behavior for debugging purposes.
+
+### Save report after execute - checkbox
+When checked the report(s) are saved, without overwrite warnings to the given directory under the reports tab.
+
+### Reports - tab
+A script may define many report targets, which will show as separate tabs within this tab control.
+
+### Config - tab
+This shows a copy of the script config section, or the loaded ini file from the command line option. A fresh load alway reloads the config section from the script file.
+Option can be changed here before the script is executed. They won’t be saved in the script file.
+
+### Task selection - tab
+When this tab is activated, the user has the possibility to select task which will be executed. Tasks (or category like tasks) may have required sub tasks, which will be selected also.
+
+## Command line options
+```
+XmlScriptInterpreter.exe <scriptfile> <options>
+
+Options:
+/var <variablename> <variablevalue>
+/ReportDirectory <directoryname>
+```
