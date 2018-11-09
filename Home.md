@@ -1,5 +1,5 @@
 # Introduction
-This repository is about matching schema components in KiCad with stock components in a PartKeepr database. This is realized in a few XML scripts to keep it maintainable. These scripts can be executed from within a single executable developed by me. The tool also delivers the possiblity to add the components to a PartKeepr project.
+This repository is about matching schema components in KiCad with stock components in a PartKeepr database. This is realized in a few XML scripts to keep it maintainable. These scripts can be executed from within a single [executable](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/XmlScriptInterpreter) developed by me. The tool also delivers the possiblity to add the components to a PartKeepr project.
 
 The reason why I've chosen this platform is because I liked the challenge. Also all of the logic is within scripts and therefore customizable and expandable.
 
