@@ -35,7 +35,7 @@ information.
 When checked Windows will shutdown, when the script is done. This is done without asking the user to save unsaved document etc.
 
 ### Pause - checkbox
-The state of this checkbox can be read with the IsPaused function. When checked the script might pause at certain points in the script.
+The state of this checkbox can be read with the PauseRequest function. When checked the script might pause at certain points in the script.
 
 ### Debug - checkbox
 The state of this checkbox can be read with the IsDebugging function. When checked the script might change it’s behavior for debugging purposes.
@@ -46,9 +46,12 @@ When checked the report(s) are saved, without overwrite warnings to the given di
 ### Reports - tab
 A script may define many report targets, which will show as separate tabs within this tab control.
 
+### Input - tab
+A way to pass a list of strings to the script. These are accessibele via an InputStrings function.
+
 ### Config - tab
-This shows a copy of the script config section, or the loaded ini file from the command line option. A fresh load alway reloads the config section from the script file.
-Option can be changed here before the script is executed. They won’t be saved in the script file.
+This shows a copy of the script config section, or the loaded ini file from the command line option. A new load always reloads the config section from the script file.
+Inif-file settings can be set here before the script is executed. These are accessibele via a ConfigInifile function. Changed settings won’t be saved in the script file. Permanent changes must be done in the scriptfile itself.
 
 ### Task selection - tab
 When this tab is activated, the user has the possibility to select task which will be executed. Tasks (or category like tasks) may have required sub tasks, which will be selected also.
