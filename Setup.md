@@ -1,4 +1,4 @@
-# Setup
+# Setup - work in progress..
 ## Files needed
 
 **Interpreter**: tool to run the scripts
@@ -9,6 +9,9 @@
 
 **Generate ESerie BOM**: a script that generates a BOM file with E-Serie values
 * \Script.Project\Generate ESerie BOM.xml
+
+**Batch files**: easy way to startup the above BOM file
+* Run ESeries.cmd
 
 **ESeriesBOM**: a constructed BOM, with series of resistors
 * \Resources.Project\ESeriesBOM.xml
