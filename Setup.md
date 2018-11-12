@@ -1,7 +1,7 @@
 # Setup - work in progress..
 ## Files in the repository
 ### Mandatory
-* **Interpreter** (tool to run the scripts):
+* **Interpreter** ([tool](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/XmlScriptInterpreter) to run the scripts):
   * \Interpreter\\XMLScriptInterpreter.exe
 * **Main script** (needed to create a BOM report and gives the possibility to enhance PartKeepr data):
   * \Script.Project\Generate BOM.xml
@@ -56,7 +56,7 @@ Alternative ways of connecting are possible, only a valid connectionstring needs
 The scripts shows in one of the report tabs what parts specifications are read. These specifications can be enhanced by:
 
 * Adding inifile sections to the description of the category
-* Adding partparameters (text or nominal value)
+* Adding part parameters (text or nominal value)
 
 I will show how to make categories, which can be used to test with a E-Series BOM file. The end result looks like this:
 ![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/PartKeeprResistorsReport.png)
