@@ -1,30 +1,30 @@
 # Setup - work in progress..
 ## Files needed
 
-**Interpreter**: tool to run the scripts
+**Interpreter** (tool to run the scripts):
 * \Interpreter\\XMLScriptInterpreter.exe
 
-**Main script**: needed to create a BOM report, and gives the possibility to enhance PartKeepr data
+**Main script** (needed to create a BOM report, and gives the possibility to enhance PartKeepr data):
 * \Script.Project\Generate BOM.xml
 
-**Generate ESerie BOM**: a script that generates a BOM file with E-Serie values
+**Generate ESerie BOM** (a script that generates a BOM file with E-Serie values):
 * \Script.Project\Generate ESerie BOM.xml
 
-**Batch files**: easy way to startup the above BOM file
+**Batch files** (easy way to startup the above BOM file):
 * \Run ESeries.cmd
 
-**ESeriesBOM**: a constructed BOM, with series of resistors
+**ESeriesBOM** (a constructed BOM, with series of resistors):
 * \Resources.Project\ESeriesBOM.xml
 
-**Libraries**: required libraries
+**Libraries** (required libraries):
 * \Script.Common.Electronics\
 
-**XML Schema's:**: handy when editing xml-files
+**XML Schema's:** (handy when editing xml-files):
 * \XmlSchemas.Common.XmlScript\
 * \XmlSchemas.Common.CodeGen\
 * \XmlSchemas.Common.KiCadBOMReporter\
 
-**Schema component mapping**: needed to map symbols to componentkinds
+**Schema component mapping** (needed to map symbols to componentkinds):
 * \Resources.Project.ComponentMappings\
 
 ## Database connection configuration
