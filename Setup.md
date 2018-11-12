@@ -11,7 +11,7 @@
 * \Script.Project\Generate ESerie BOM.xml
 
 **Batch files**: easy way to startup the above BOM file
-* Run ESeries.cmd
+* \Run ESeries.cmd
 
 **ESeriesBOM**: a constructed BOM, with series of resistors
 * \Resources.Project\ESeriesBOM.xml
