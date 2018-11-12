@@ -71,6 +71,9 @@ Some categories have a functional ini-file like description, which are below:
 
 ![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/PartKeeprCategoryResistors.png)
 
+## Checking the E-series BOM
+Execute "Run ESeries.cmd"
+
 
 ## Startup from KiCad 5.0
 KiCad expects a console application, so we start it via cmd.exe
