@@ -1,47 +1,9 @@
 # Setup - fields
-## Field definitions
-Componentkinds are defined and mapped with library symbols (Key) in script: Script.Common.Electronics\BOM classes.xml
+##ComponentKinds
+Components with similar specification properties like bipolar an unipolar capacitors are handled by the same specification class. Components of the same class however can have a different component kind value. Components that are mostly distinguished by a part number (ne 555) instead of a value (1Ω) are all handled by a generic component class. This includes transistors, ic’s, and more than 70 other component kinds. The reason behind this, is that is quite some work to implement a class. And it’s not worthwhile to implement a class if a single property (part number) already sets different components of the same kind apart.
 
- ```xml
-    <Procedure Identifier="InitSymbolComponentKindIndex">
-      <Parameters>
-        <Parameter Identifier="Index" Type="TAbstractBoxedValueMappingHashIndex"/>
-      </Parameters>
-      <Block>
-        <inx:Index.MapValue Index="Index" Key="'Amplifier_Operational:'" Value="TComponentKind.ckOpAmp"/>
-        <inx:Index.MapValue Index="Index" Key="'Connector_Generic:'" Value="TComponentKind.ckConnector"/>
-        <inx:Index.MapValue Index="Index" Key="'Connector:'" Value="TComponentKind.ckConnector"/>
-        <inx:Index.MapValue Index="Index" Key="':R'" Value="TComponentKind.ckResistor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:R'" Value="TComponentKind.ckResistor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:R_POT_TRIM'" Value="TComponentKind.ckVariableResistor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:C_Small'" Value="TComponentKind.ckCapacitor"/>
-        <inx:Index.MapValue Index="Index" Key="':C'" Value="TComponentKind.ckCapacitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:C'" Value="TComponentKind.ckCapacitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:L_Small'" Value="TComponentKind.ckInductor"/>
-        <inx:Index.MapValue Index="Index" Key="':L'" Value="TComponentKind.ckInductor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:L'" Value="TComponentKind.ckInductor"/>
-        <inx:Index.MapValue Index="Index" Key="':CP'" Value="TComponentKind.ckPolarisedCapacitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:CP'" Value="TComponentKind.ckPolarisedCapacitor"/>
-        <inx:Index.MapValue Index="Index" Key="':D'" Value="TComponentKind.ckDiode"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:D'" Value="TComponentKind.ckDiode"/>
-        <inx:Index.MapValue Index="Index" Key="':D_Zener'" Value="TComponentKind.ckZenerDiode"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:D_Zener'" Value="TComponentKind.ckZenerDiode"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:Q_NPN_EBC'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:Q_NPN_CBE'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:Q_NPN_BCE'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:Q_NPN_ECB'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:Q_NPN_BEC'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:Q_NPN_CEB'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
+In stock components, the component kind can be set in a ComponentKind part parameter or in the description ini of the category.
 
-        <inx:Index.MapValue Index="Index" Key="'Device:Q_PNP_EBC'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:Q_PNP_CBE'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:Q_PNP_BCE'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:Q_PNP_ECB'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:Q_PNP_BEC'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Device:Q_PNP_CEB'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Transistor_BJT:'" Value="TComponentKind.ckBipolarJunctionTransitor"/>
-        <inx:Index.MapValue Index="Index" Key="'Transistor_FET:'" Value="TComponentKind.ckFieldEffectTransitor"/>
-      </Block>
-    </Procedure>
-```
-With this setup the componentkind from KiCad schema symbols can be found, without setting it as a field value. Some component classes accept/manage multiple componentkinds.
+From schema components the lib/symbol is used to map them to a component kind. These mappings are defined in several xml files in the directory “”. Which are read at the startup of the script. For personal components it’s best to create a mapping file your self, so future updates don’t need to be merged.
+
+Because there are so many, component kinds in the are generated from a xml file, this 
