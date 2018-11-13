@@ -18,7 +18,7 @@
   * \Resources.Project\ESeriesBOM.xml
 * **Generate ESerie BOM** (a script that generated the above BOM file with E-Serie values):
   * \Script.Project\Generate ESerie BOM.xml
-* **XML Schema's** (handy when editing xml-files, if you keep the directory structure intact they will be found when your xml-editor supports them):
+* **XML Schema's** (handy when editing xml-files, if you keep the directory structure intact they will be found and used when your xml-editor supports them):
   * \XmlSchemas.Common.XmlScript\
   * \XmlSchemas.Common.CodeGen\
   * \XmlSchemas.Common.KiCadBOMReporter\
