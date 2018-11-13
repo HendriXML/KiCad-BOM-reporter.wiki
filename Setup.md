@@ -70,6 +70,7 @@ Some categories have a functional ini-file like description, which are below:
 ![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/PartKeeprCategoryZenerdiode.png)
 
 ![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/PartKeeprCategoryResistors.png)
+[Resistor] should be the first line in the description.
 
 ## Checking the E-series BOM
 Execute "Run ESeries.cmd"
