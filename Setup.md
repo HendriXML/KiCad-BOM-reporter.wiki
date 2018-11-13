@@ -1,4 +1,4 @@
-# Setup - work in progress..
+# Setup
 ## Files in the repository
 ### Mandatory
 * **Interpreter** ([tool](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/XmlScriptInterpreter) to run the scripts):
