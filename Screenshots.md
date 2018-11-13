@@ -17,3 +17,9 @@
 
 ## Enhanced specifications
 ![BOM](https://raw.githubusercontent.com/wiki/HendriXML/KiCad-BOM-reporter/Images/EnhancedSpecification.png)
+
+## Update descriptions
+![BOM](https://raw.githubusercontent.com/wiki/HendriXML/KiCad-BOM-reporter/Images/UpdateDescriptions.png)
+
+## Create new parts and and them to the project in one step
+![BOM](https://raw.githubusercontent.com/wiki/HendriXML/KiCad-BOM-reporter/Images/ProjectListPartKeepr.png)
