@@ -16,10 +16,10 @@
 ![BOM](https://raw.githubusercontent.com/wiki/HendriXML/KiCad-BOM-reporter/Images/ProjectListPartKeepr.png)
 
 ## Enhanced specifications
-![BOM](https://raw.githubusercontent.com/wiki/HendriXML/KiCad-BOM-reporter/Images/EnhancedSpecification.png)
+![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/EnhancedSpecification.png)
 
 ## Update descriptions
-![BOM](https://raw.githubusercontent.com/wiki/HendriXML/KiCad-BOM-reporter/Images/UpdateDescriptions.png)
+![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/UpdateDescriptions.png)
 
 ## Create new parts and and them to the project in one step
-![BOM](https://raw.githubusercontent.com/wiki/HendriXML/KiCad-BOM-reporter/Images/CreatePartsProjectList.png)
+![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/CreatePartsProjectList.png)
