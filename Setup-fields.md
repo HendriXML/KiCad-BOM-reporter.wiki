@@ -1,24 +1,70 @@
 # Setup - fields
 ## Field definitions
 Fields are defined and mapped with names (Key) in script: Script.Common.Electronics\BOM classes.xml
-
- ```xml
-   <Procedure Identifier="InitCustomFieldIndex">
+```xml
+    <Function Identifier="GetCustomFieldName" Type="string" IsDeterministic="true">
       <Parameters>
-        <Parameter Identifier="Index" Type="TAbstractBoxedValueMappingHashIndex"/>
+        <Parameter Identifier="Field" Type="TCustomField"/>
       </Parameters>
       <Block>
-        <inx:Index.MapValue Index="Index" Key="'ComponentKind'" Value="TCustomField.cfComponentKind"/>
-        <inx:Index.MapValue Index="Index" Key="'Footprint'" Value="TCustomField.cfFootprint"/>
-        <inx:Index.MapValue Index="Index" Key="'PartNumber'" Value="TCustomField.cfPartNumber"/>
-        <inx:Index.MapValue Index="Index" Key="'Manufacturer'" Value="TCustomField.cfManufacturer"/>
-        <inx:Index.MapValue Index="Index" Key="'PowerRating'" Value="TCustomField.cfPowerRating"/>
-        <inx:Index.MapValue Index="Index" Key="'VoltageRating'" Value="TCustomField.cfVoltageRating"/>
-        <inx:Index.MapValue Index="Index" Key="'AmperageRating'" Value="TCustomField.cfAmperageRating"/>
-        <inx:Index.MapValue Index="Index" Key="'Tolerance'" Value="TCustomField.cfTolerance"/>
-        <inx:Index.MapValue Index="Index" Key="'Technology'" Value="TCustomField.cfTechnology"/>
-        <inx:Index.MapValue Index="Index" Key="'Pins'" Value="TCustomField.cfPins"/>
+        <Case Expression="Field" Optimalisation="integermapping">
+          <On Select="TCustomField.Unknown">
+            <Execute Statement="Result:= ''"/>
+          </On>
+          <On Select="TCustomField.ComponentKind">
+            <Execute Statement="Result:= 'ComponentKind'"/>
+          </On>
+          <On Select="TCustomField.Value">
+            <Execute Statement="Result:= 'Value'"/>
+          </On>
+          <On Select="TCustomField.Footprint">
+            <Execute Statement="Result:= 'Footprint'"/>
+          </On>
+          <On Select="TCustomField.InternalPartNumber">
+            <Execute Statement="Result:= 'InternalPartNumber'"/>
+          </On>
+          <On Select="TCustomField.PartNumber">
+            <Execute Statement="Result:= 'PartNumber'"/>
+          </On>
+          <On Select="TCustomField.Manufacturer">
+            <Execute Statement="Result:= 'Manufacturer'"/>
+          </On>
+          <On Select="TCustomField.PowerRating">
+            <Execute Statement="Result:= 'PowerRating'"/>
+          </On>
+          <On Select="TCustomField.VoltageRating">
+            <Execute Statement="Result:= 'VoltageRating'"/>
+          </On>
+          <On Select="TCustomField.AmperageRating">
+            <Execute Statement="Result:= 'AmperageRating'"/>
+          </On>
+          <On Select="TCustomField.Tolerance">
+            <Execute Statement="Result:= 'Tolerance'"/>
+          </On>
+          <On Select="TCustomField.Technology">
+            <Execute Statement="Result:= 'Technology'"/>
+          </On>
+          <On Select="TCustomField.Pins">
+            <Execute Statement="Result:= 'Pins'"/>
+          </On>
+          <On Select="TCustomField.ForwardVoltage">
+            <Execute Statement="Result:= 'ForwardVoltage'"/>
+          </On>
+          <On Select="TCustomField.ReverseVoltage">
+            <Execute Statement="Result:= 'ReverseVoltage'"/>
+          </On>
+          <On Select="TCustomField.BreakSpeed">
+            <Execute Statement="Result:= 'BreakSpeed'"/>
+          </On>
+          <On Select="TCustomField.Dimensions">
+            <Execute Statement="Result:= 'Dimensions'"/>
+          </On>
+          <Otherwise>
+            <Raise Expression="Exception.Create('Unmapped CustomField')"/>
+          </Otherwise>
+        </Case>
       </Block>
-    </Procedure>
+    </Function>
+
 ```
 The names kan be used in classes that support them. Specification values can be added with those names in KiCad symbol fields, in PartKeepr category inifile sections, and in Part parameters as a stringvalue or a nominal value.  
