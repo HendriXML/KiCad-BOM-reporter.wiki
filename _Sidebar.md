@@ -5,4 +5,5 @@
     * [Localization](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Localization)
     * [Fields and where to use them](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Setup-fields)
     * [How component kinds are determined](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Setup-componentkinds)
+  * [Tasks](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Tasks)
   * [XmlScriptInterpreter tool](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/XmlScriptInterpreter)
