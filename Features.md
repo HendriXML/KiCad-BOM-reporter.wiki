@@ -6,4 +6,4 @@
 * share values between components in PartKeepr categories
 * update descriptions with uniformly generated ones, that show also inherited parameters
 * update part names with uniform formatting
-* create part that aren't in the PartKeepr database yet.
+* create parts that aren't in the PartKeepr database yet.
