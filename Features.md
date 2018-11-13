@@ -4,3 +4,6 @@
 * display of max current of zenerdiodes when powerrating is know
 * import matched stock components in a PartKeepr project
 * share values between components in PartKeepr categories
+* update descriptions with uniformly generated ones, that show also inherited parameters
+* update part names with uniform formatting
+* create part that aren't in the PartKeepr database yet.
