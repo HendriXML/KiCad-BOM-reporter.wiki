@@ -4,6 +4,6 @@ Components with similar specification properties like bipolar an unipolar capaci
 
 In stock components, the component kind can be set in a ComponentKind part parameter or in the description ini of the category.
 
-From schema components the lib/symbol is used to map them to a component kind. These mappings are defined in several xml files in the directory “”. Which are read at the startup of the script. For personal components it’s best to create a mapping file your self, so future updates don’t need to be merged.
+From schema components the lib/symbol is used to map them to a component kind. These mappings are defined in several xml files in the directory “Resources.Project.ComponentMappings”. Which are read at the startup of the script. For personal components it’s best to create a mapping file your self, so future updates don’t need to be merged.
 
-Because there are so many, component kinds in the are generated from a xml file, this 
+Because there are so many, component kinds in the are generated from a xml file "Script.Common.Electronics\ComponentKinds.xml", this makes it possible to maintain them in a single location.
