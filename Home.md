@@ -53,4 +53,4 @@ These values can be overruled by adding them as extra Part Parameters. Text para
 
 After [schema component and stock component matching](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Schema-component-and-stock-component-matching) the stockparts and the locations where to find them are reported.
 
-Schema components that couldn’t be matched can be added by the script.
+Schema components that couldn’t be matched can be [added](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Tasks) by the script automatically. Also the BOM can be transferred to a Partkeepr project.
