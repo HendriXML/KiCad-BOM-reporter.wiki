@@ -21,7 +21,7 @@ These differences are implemented by the following specification classes:
 * Connectors
 * Generic components
 
-Within classes it is possible to have different component kinds, like unipolar and bipolar capacitors. 
+Within classes it is possible to have different [component kinds](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Setup-componentkinds), like unipolar and bipolar capacitors. 
 
 ## Collecting schema component specifications
 The component kind (and corresponding component class) of a schema component is mostly determined from its library identifier (Device:R for example).
