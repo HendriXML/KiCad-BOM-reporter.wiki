@@ -28,4 +28,4 @@ Adds or removes part to or from the project. New parts can be created when neede
 Allows you to normalize part names. Values can be formatted in various ways. Even with different prefix symbols characters, the like for micro, (u, μ and µ (looks the same but has a different character code)) are supported when reading values. In the script those are decoded and reformatted in a uniform way. With this action one can write this new value back. The task is checked by default if there are no differences.
 
 ## ChangePartDescriptions
-The script is in most situations able to make a very nice new descriptions with accumulated parameter values (also those that are inherited). This can be a real time saver, just check the parts that need a new description.
+The script is in most situations able to make very nice new descriptions with accumulated parameter values (also those that are inherited). This can be a real time saver, just check the parts that need a new description.
