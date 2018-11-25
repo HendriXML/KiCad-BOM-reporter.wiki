@@ -29,10 +29,9 @@ The state of this checkbox can be read with the IsVerbose function. When checked
 
 ### Close after execute - checkbox
 When checked the application will end, when the script is done.
-information.
 
 ### Close Windows after execute - checkbox
-When checked Windows will shutdown, when the script is done. This is done without asking the user to save unsaved document etc.
+When checked Windows will shutdown, when the script finishes. This is done without asking the user to save unsaved document etc.
 
 ### Pause - checkbox
 The state of this checkbox can be read with the PauseRequest function. When checked the script might pause at certain points in the script.
@@ -51,7 +50,7 @@ A way to pass a list of strings to the script. These are accessibele via an Inpu
 
 ### Config - tab
 This shows a copy of the script config section, or the loaded ini file from the command line option. A new load always reloads the config section from the script file.
-Inif-file settings can be set here before the script is executed. These are accessibele via a ConfigInifile function. Changed settings won’t be saved in the script file. Permanent changes must be done in the scriptfile itself.
+Inif-file settings can be set here before the script is executed. These are accessible via a ConfigInifile function. Changed settings won’t be saved in the script file. Permanent changes must be done in the scriptfile itself.
 
 ### Task selection - tab
 When this tab is activated, the user has the possibility to select task which will be executed. Tasks (or category like tasks) may have required sub tasks, which will be selected also.
