@@ -3,7 +3,7 @@ This is an application developed by me in Delphi. The coding is with XML element
 
 Because is the base is XML the possibility to create extra “coding constructs” are endles. These are documented in XML schema’s and are used as a great way to make normally complex code more user friendly.
 
-Script can define report targets, which are mapped to RichText controls. In this way it is easy to create reports with (some) text formatting.
+Scripts can define report targets, which are then mapped to RichText controls. In this way it is easy to create reports with (some) text formatting.
 
 ## User interface
 ![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/XmlScriptInterpreter.png)
