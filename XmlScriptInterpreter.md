@@ -1,4 +1,9 @@
 # XmlScriptInterpreter
+This is an application developed by me in Delphi. The coding is with XML elements, structured similar like the Object Pascal language. Code is “compiled” single pass with XML SAX in a efficient way. After this execution is pretty fast as well. 
+
+Because is the base is XML the possibility to create extra “coding constructs” are endles. These are documented in XML schema’s and are used as a great way to make normally complex code more user friendly.
+
+Script can define report targets, which are mapped to RichText controls. In this way it is easy to create reports with (some) text formatting.
 
 ## User interface
 ![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/XmlScriptInterpreter.png)
