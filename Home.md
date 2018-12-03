@@ -3,7 +3,7 @@ This repository is about matching schema components in KiCad with stock componen
 
 The reason why I've chosen this platform is because I liked the challenge. Also all of the logic is within scripts and therefore customizable and expandable.
 
-The total [setup](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Setup) about precise matching, with very little data entry burden. It is also about getting information fast and easy. Specifications in reports are enhanced with calculated information, for example the e-serie of values and what the maximum voltage or amperage a resistor can take. 
+The total [setup](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Setup) is about precise matching, with very little data entry burden. It is also about getting information fast and easy. Specifications in reports are enhanced with calculated information, for example the e-serie of values and what the maximum voltage or amperage a resistor can take. 
 
 I will explain how the matching is realised.
 
