@@ -24,7 +24,7 @@ These differences are implemented by the following specification classes:
 Within classes it is possible to have different [component kinds](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Setup-componentkinds), like unipolar and bipolar capacitors. 
 
 ## Collecting schema component specifications
-The component kind (and corresponding component class) of a schema component is mostly determined from its library identifier (Device:R for example).
+The component kind (and corresponding component class) of a schema component is mostly determined by its library identifier (Device:R for example).
 Resistance, capacitance, inductance, zenervoltage values are parsed from the value field. Different formats are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values are formatted.
 Parameters can also originate from default values, like a 250mW powerrating of normal resistors.
 These values can be overruled by adding them as extra fields.
