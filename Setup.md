@@ -83,7 +83,7 @@ KiCad expects a console application, so we start it via cmd.exe:
 cmd /c start "XMLScriptInterpreter" "{your path}\XMLScriptInterpreter.exe" "{your path}\Generate BOM.xml" /var BomFilename "%I" /var ProjectDirectory "%O" /Execute
 ```
 
-Kicad will keep waiting for the application to close, I did not find this very useful, so gladly there’s another way of launching the app via powershell.exe:
+Kicad will keep waiting for the application to close, I did not find this very useful, so luckily there’s another way of launching the app via powershell.exe:
 
 ```
 powershell.exe -command Start-Process -FilePath "{your path}\XMLScriptInterpreter.exe" -Argument '\"{your path}\Generate BOM.xml\" /var BomFilename \"%I\" /var ProjectDirectory \"%O\" /Execute'
