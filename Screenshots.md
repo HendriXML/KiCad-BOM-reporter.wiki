@@ -21,5 +21,5 @@
 ## Update descriptions
 ![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/UpdateDescriptions.png)
 
-## Create new parts and and them to the project in one step
+## Create new parts and add them to the project in one step
 ![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/CreatePartsProjectList.png)
