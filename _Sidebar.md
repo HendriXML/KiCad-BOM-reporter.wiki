@@ -7,3 +7,4 @@
     * [How component kinds are determined](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Setup-componentkinds)
   * [Tasks](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Tasks)
   * [XmlScriptInterpreter tool](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/XmlScriptInterpreter)
+  * [FAQ](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/FAQ)
