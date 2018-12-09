@@ -1,7 +1,7 @@
 # XmlScriptInterpreter
-This is an application developed by me in Delphi. The coding is with XML elements, structured similar like the Object Pascal language. Code is “compiled” in a single pass with XML SAX in an efficient way. After this execution is pretty fast as well. 
+This is an application developed by me in Delphi. The coding is with XML elements, structured similar like the Object Pascal language. Code is “compiled” in a single pass with XML SAX in an efficient way. After this execution is fast as well. 
 
-Because is the base is XML the possibility to create extra “coding constructs” are endles. These are documented in XML schema’s and are used as a great way to make normally complex code more user friendly.
+Because the base is XML the possibility to create extra “coding constructs” are endles. These are documented in XML schema’s and are used as a great way to make normally complex code more user friendly.
 
 Scripts can define report targets, which are then mapped to RichText controls. In this way it is easy to create reports with (some) text formatting.
 
