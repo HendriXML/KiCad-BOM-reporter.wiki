@@ -18,6 +18,8 @@ These differences are implemented by the following specification classes:
 * Capacitors
 * Inductors
 * Zener diodes
+* Diodes
+* Fuses
 * Connectors
 * Generic components
 
