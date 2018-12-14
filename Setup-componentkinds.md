@@ -5,4 +5,4 @@ In stock components, the component kind can be set in a ComponentKind part param
 
 From schema components the lib/symbol is used to map them to a component kind. These mappings are defined in several xml files in the directory “Resources.Project.ComponentMappings”. Which are read at the startup of the script. For personal components it’s best to create a mapping file your self, so future updates don’t need to be merged.
 
-Because there are so many, component kinds are generated from a xml file "Script.Common.Electronics\ComponentKinds.xml", this makes it possible to maintain them and their descriptions in a single location.
+Because there are so many, component kinds are generated from a xml file "Script.Common.Electronics\ComponentKinds.xml", this makes it possible to maintain them and keep their descriptions in a single location.
