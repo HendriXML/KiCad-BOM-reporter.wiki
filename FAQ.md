@@ -1,2 +1,5 @@
 ### Why are some of my values between !! - exclamation marks?
 Values are between !! if they couldn’t be parsed correctly. Those error values are not used during matching and other processing.
+
+### Why are there many scriptfiles to do such simple tasks? Is this a exploded beginners project?
+Not really, KiCad for example comes with a huge library of components. In this solution the fundamental approach is potentially be able to handle them all differently. Distinguishing between component kinds comes with a price of having a lot more code.
