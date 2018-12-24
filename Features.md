@@ -1,4 +1,5 @@
 * allow coarse or fine matching, depending on how many component requirements are added in KiCad
+* having a - in the component name in KiCad shows available components of that component kind and requirement restrictions.
 * display of E-series, see at a glance how general or special values are
 * display of max voltage and max current of resistors when powerrating is know.
 * display of max current of zenerdiodes when powerrating is know
