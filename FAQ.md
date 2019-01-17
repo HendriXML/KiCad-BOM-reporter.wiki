@@ -3,3 +3,6 @@ Values are between !! if they couldn’t be parsed correctly. Those error values
 
 ### Why are there so many scriptfiles to do such simple tasks? Is this a exploded beginners project?
 Not really, KiCad for example comes with a huge library of components. In this solution the fundamental approach is potentially be able to handle them all differently. Distinguishing between component kinds comes with a price of having a lot more code.
+
+### What kind of output is being generated?
+It’s richtext (rtf). It is easy to add extra text when working with this format, that keeps the speed up when the ouput gets really big.
