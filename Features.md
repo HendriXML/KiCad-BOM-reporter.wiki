@@ -8,3 +8,5 @@
 * update descriptions with uniformly generated ones, that show also inherited parameters
 * update part names with uniform formatting
 * create parts that aren't in the PartKeepr database yet.
+* show calculated specification besides schematic values
+* report stock components that match a range of values
