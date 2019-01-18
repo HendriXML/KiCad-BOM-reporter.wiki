@@ -17,6 +17,12 @@ Fields are defined and mapped with names (Key) in script: Script.Common.Electron
           <On Select="TCustomField.Value">
             <Execute Statement="Result:= 'Value'"/>
           </On>
+          <On Select="TCustomField.ValueMin">
+            <Execute Statement="Result:= 'Value.Min'"/>
+          </On>
+          <On Select="TCustomField.ValueMax">
+            <Execute Statement="Result:= 'Value.Max'"/>
+          </On>
           <On Select="TCustomField.Footprint">
             <Execute Statement="Result:= 'Footprint'"/>
           </On>
@@ -32,14 +38,38 @@ Fields are defined and mapped with names (Key) in script: Script.Common.Electron
           <On Select="TCustomField.PowerRating">
             <Execute Statement="Result:= 'PowerRating'"/>
           </On>
+          <On Select="TCustomField.PowerRatingMin">
+            <Execute Statement="Result:= 'PowerRating.Min'"/>
+          </On>
+          <On Select="TCustomField.PowerRatingMax">
+            <Execute Statement="Result:= 'PowerRating.Max'"/>
+          </On>
           <On Select="TCustomField.VoltageRating">
             <Execute Statement="Result:= 'VoltageRating'"/>
+          </On>
+          <On Select="TCustomField.VoltageRatingMin">
+            <Execute Statement="Result:= 'VoltageRating.Min'"/>
+          </On>
+          <On Select="TCustomField.VoltageRatingMax">
+            <Execute Statement="Result:= 'VoltageRating.Max'"/>
           </On>
           <On Select="TCustomField.AmperageRating">
             <Execute Statement="Result:= 'AmperageRating'"/>
           </On>
+          <On Select="TCustomField.AmperageRatingMin">
+            <Execute Statement="Result:= 'AmperageRating.Min'"/>
+          </On>
+          <On Select="TCustomField.AmperageRatingMax">
+            <Execute Statement="Result:= 'AmperageRating.Max'"/>
+          </On>
           <On Select="TCustomField.Tolerance">
             <Execute Statement="Result:= 'Tolerance'"/>
+          </On>
+          <On Select="TCustomField.ToleranceMin">
+            <Execute Statement="Result:= 'Tolerance.Min'"/>
+          </On>
+          <On Select="TCustomField.ToleranceMax">
+            <Execute Statement="Result:= 'Tolerance.Max'"/>
           </On>
           <On Select="TCustomField.Technology">
             <Execute Statement="Result:= 'Technology'"/>
@@ -50,8 +80,20 @@ Fields are defined and mapped with names (Key) in script: Script.Common.Electron
           <On Select="TCustomField.ForwardVoltage">
             <Execute Statement="Result:= 'ForwardVoltage'"/>
           </On>
-          <On Select="TCustomField.ReverseVoltage">
-            <Execute Statement="Result:= 'ReverseVoltage'"/>
+          <On Select="TCustomField.ForwardVoltageMin">
+            <Execute Statement="Result:= 'ForwardVoltage.Min'"/>
+          </On>
+          <On Select="TCustomField.ForwardVoltageMax">
+            <Execute Statement="Result:= 'ForwardVoltage.Max'"/>
+          </On>
+          <On Select="TCustomField.ReverseVoltageRating">
+            <Execute Statement="Result:= 'ReverseVoltageRating'"/>
+          </On>
+          <On Select="TCustomField.ReverseVoltageRatingMin">
+            <Execute Statement="Result:= 'ReverseVoltageRating.Min'"/>
+          </On>
+          <On Select="TCustomField.ReverseVoltageRatingMax">
+            <Execute Statement="Result:= 'ReverseVoltageRating.Max'"/>
           </On>
           <On Select="TCustomField.BreakSpeed">
             <Execute Statement="Result:= 'BreakSpeed'"/>
@@ -65,6 +107,5 @@ Fields are defined and mapped with names (Key) in script: Script.Common.Electron
         </Case>
       </Block>
     </Function>
-
 ```
 The names kan be used in classes that support them. Specification values can be added with those names in KiCad symbol fields, in PartKeepr category inifile sections, and in Part parameters as a stringvalue or a nominal value.  
