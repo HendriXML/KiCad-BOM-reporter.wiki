@@ -7,9 +7,9 @@
   * display E-series, see at a glance how general or special values are
   * display max voltage and max current of resistors when powerrating is know.
   * display max current of zenerdiodes when powerrating is know
-  * display calculated specification besides schematic values
+  * display calculated specifications besides schematic values
 * Update PartKeepr
-  * update descriptions with uniformly generated ones, that show also inherited parameters
+  * update descriptions with uniformly generated ones, also showing inherited parameters
   * update part names with uniform formatting
   * import matched stock components in a PartKeepr project
   * create parts that aren't in the PartKeepr database yet.
