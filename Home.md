@@ -21,6 +21,7 @@ These differences are implemented by the following specification classes:
 * Diodes
 * Fuses
 * Connectors
+* Integrated circuits
 * Generic components
 
 Within classes it is possible to have different [component kinds](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Setup-componentkinds), like unipolar and bipolar capacitors. 
