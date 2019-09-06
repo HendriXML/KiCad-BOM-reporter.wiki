@@ -7,7 +7,10 @@ Not really, KiCad for example comes with a huge library of components. In this s
 ### What kind of output is being generated?
 It’s richtext (rtf). It is easy to add extra text when working with this format, that keeps the speed up when the ouput gets really big.
 
-### How do I match a range of values
+### How do I match a range of values?
 In KiCad one can add fields with a .Min and .Max suffix. Stockvalues within that range will be matched. For example:
 PowerRating.Min = 1W
 Will match resistors that can take 1W of desipation and more.
+
+### How about reporting the location categories in the location report?
+Categories are reported, but only their Description, this way the user has control over what categories needs to be hidden/shown.
