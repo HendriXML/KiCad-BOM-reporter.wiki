@@ -3,11 +3,13 @@
   * having a - in the component value in KiCad shows available components of that component kind, filtered by its requirement restrictions.
   * report stock components that match a range of values
   * share specifications between components in PartKeepr categories
+  * match footprint using wildcard expressions
 * Display
   * display E-series, see at a glance how general or special values are
   * display max voltage and max current of resistors when powerrating is know.
   * display max current of zenerdiodes when powerrating is know
   * display calculated specifications besides schematic values
+  * display or hide footprints
 * Update PartKeepr
   * update descriptions with uniformly generated ones, also showing inherited parameters
   * update part names with uniform formatting
