@@ -25,4 +25,4 @@
 ![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/CreatePartsProjectList.png)
 
 ## Match footprints
-![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/Images/Bom%20report%20-%20footprints.png)
+![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/Bom%20report%20-%20footprints.png)
