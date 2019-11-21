@@ -40,7 +40,6 @@ For example
 ```
 [Resistor]
 ComponentKind=Resistor
-Footprint=THT
 ```
 Or a subcategory resistor
 ```
