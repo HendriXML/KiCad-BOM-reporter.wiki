@@ -82,8 +82,8 @@ Wraps every executable unit with a context reporting one, so a stacktrace can be
 * BomFilename <filename>
 Version > 2.0
 * Unattended <tasks>
- * Bom, BomEEVBlog, BomDokuWiki, BomDesignators, BomOrderPicking, Stock, StorageLocations, PartKeeprProjects
+  * Bom, BomEEVBlog, BomDokuWiki, BomDesignators, BomOrderPicking, Stock, StorageLocations, PartKeeprProjects
 * HideSpecs <specs>
- * ESerieOfValue, ResistorMaxAmpVolt, ZenerDiodeMaxAmp, Footprint
+  * ESerieOfValue, ResistorMaxAmpVolt, ZenerDiodeMaxAmp, Footprint
 
 
