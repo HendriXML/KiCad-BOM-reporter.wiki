@@ -72,6 +72,8 @@ Options:
 /CloseOnTerminate
 /ShutDownOnTerminate
 /StackInfo
+Version > 6.5:
+/ActivateReportTarget
 ```
 ### Option /StackInfo
 Wraps every executable unit with a context reporting one, so a stacktrace can be shown when a exception occurs.
