@@ -81,7 +81,10 @@ Wraps every executable unit with a context reporting one, so a stacktrace can be
 ### Option /Var
 ```
 BomFilename <filename>
+```
+
 Version > 2.0
+```
 Unattended <tasks>
   Task: Bom, BomEEVBlog, BomDokuWiki, BomDesignators, BomOrderPicking, Stock, StorageLocations, PartKeeprProjects
 HideSpecs <specs>
