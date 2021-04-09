@@ -79,11 +79,13 @@ Version > 6.5:
 Wraps every executable unit with a context reporting one, so a stacktrace can be shown when a exception occurs.
 
 ### Option /Var
-* BomFilename <filename>
+```
+BomFilename <filename>
 Version > 2.0
-* Unattended <tasks>
-  * Bom, BomEEVBlog, BomDokuWiki, BomDesignators, BomOrderPicking, Stock, StorageLocations, PartKeeprProjects
-* HideSpecs <specs>
-  * ESerieOfValue, ResistorMaxAmpVolt, ZenerDiodeMaxAmp, Footprint
+Unattended <tasks>
+  Task: Bom, BomEEVBlog, BomDokuWiki, BomDesignators, BomOrderPicking, Stock, StorageLocations, PartKeeprProjects
+HideSpecs <specs>
+   Specs: ESerieOfValue, ResistorMaxAmpVolt, ZenerDiodeMaxAmp, Footprint
+```
 
 
