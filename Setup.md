@@ -30,23 +30,23 @@ Install a ODBC/OleDB Provider, for my database server I needed a driver from thi
 
 And setup a ODBC link using the installed ODBC provider to your MariaDB/MySQL database, best name it: PartKeepr like this:
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/ODBC.png)
+![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC.png)
 
 By following these steps:
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/ODBC-MariaDB.png)
+![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/ODBC-MariaDB-1-DBName.png)
+![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB-1-DBName.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/ODBC-MariaDB-2-Login.png)
+![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB-2-Login.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/ODBC-MariaDB-3-Characterset.png)
+![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB-3-Characterset.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/ODBC-MariaDB-4-options.png)
+![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB-4-options.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/ODBC-MariaDB-5-ssloptions.png)
+![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB-5-ssloptions.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/ODBC-MariaDB-6-settings.png)
+![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB-6-settings.png)
 
 
 Alternative ways of connecting are possible, only a valid connectionstring needs to be provided. The main script has a inifile section for it.
@@ -59,17 +59,17 @@ The scripts shows in one of the report tabs what parts specifications are read. 
 * Adding part parameters (text or nominal value)
 
 I will show how to make categories, which can be used to test with a E-Series BOM file. The end result looks like this:
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/PartKeeprResistorsReport.png)
+![PartKeeprResistorsReport](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/PartKeeprResistorsReport.png)
 
 Some categories have a functional ini-file like description, which are below:
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/PartKeeprCategoryElco.png)
+![PartKeeprCategoryElco](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/PartKeeprCategoryElco.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/PartKeeprCategoryCeramic.png)
+![PartKeeprCategoryCeramic](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/PartKeeprCategoryCeramic.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/PartKeeprCategoryZenerdiode.png)
+![PartKeeprCategoryZenerdiode](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/PartKeeprCategoryZenerdiode.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/blob/master/Wiki/SetupStepsImages/PartKeeprCategoryResistors.png)
+![PartKeeprCategoryResistors](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/PartKeeprCategoryResistors.png)
 [Resistor] should be the first line in the description.
 
 ## Checking the E-series BOM
