@@ -26,3 +26,6 @@
 
 ## Match footprints
 ![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/Bom%20report%20-%20footprints.png)
+
+## Simlulate combinations to get the best match for a replacement value
+![Combining resistors](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/CombiningResistors.png)
