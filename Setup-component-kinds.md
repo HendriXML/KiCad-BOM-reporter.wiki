@@ -1,4 +1,4 @@
-# Setup - componentKinds
+# Setup - component kinds
 Components with similar specification properties like bipolar an unipolar capacitors are handled by the same specification class. Components of the same class however can have a different component kind value. Components that are mostly distinguished by a part number (ne 555) instead of a value (1Ω, passives) are all handled by a generic component class. This includes transistors, ic’s, and more than 70 other component kinds. The reason behind this, is that is quite some work to implement a class. And it’s not worthwhile to implement a class if a single property (part number) already sets different components of the same kind apart.
 
 In stock components, the component kind can be set in a ComponentKind part parameter or in the description ini of the category.
