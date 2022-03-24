@@ -11,7 +11,7 @@
   * display calculated specifications besides schematic values
   * display or hide footprints
   * display or hide sheetinfo
-  * the most optimal combination/configuration of stock components (resistors, capacitors, inductors) to get an replacement value
+  * display the most optimal combination/configuration of stock components (resistors, capacitors, inductors) to get an replacement value
 * Update PartKeepr
   * update descriptions with uniformly generated ones, also showing inherited parameters
   * update part names with uniform formatting
