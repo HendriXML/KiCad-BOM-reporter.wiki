@@ -1,7 +1,7 @@
 # Setup
 ## Files in the repository
 ### Mandatory
-* **Interpreter** ([tool](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/XmlScriptInterpreter) to run the scripts):
+* **Interpreter** ([tool](./XmlScriptInterpreter) to run the scripts):
   * \Interpreter\\XMLScriptInterpreter.exe
 * **Main script** (needed to create a BOM report and gives the possibility to enhance PartKeepr data):
   * \Script.Project\Generate BOM.xml
@@ -30,23 +30,23 @@ Install a ODBC/OleDB Provider, for my database server I needed a driver from thi
 
 And setup a ODBC link using the installed ODBC provider to your MariaDB/MySQL database, best name it: PartKeepr like this:
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC.png)
+![XmlScriptInterpreter](./SetupStepsImages/ODBC.png)
 
 By following these steps:
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB.png)
+![XmlScriptInterpreter](./SetupStepsImages/ODBC-MariaDB.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB-1-DBName.png)
+![XmlScriptInterpreter](./SetupStepsImages/ODBC-MariaDB-1-DBName.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB-2-Login.png)
+![XmlScriptInterpreter](./SetupStepsImages/ODBC-MariaDB-2-Login.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB-3-Characterset.png)
+![XmlScriptInterpreter](./SetupStepsImages/ODBC-MariaDB-3-Characterset.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB-4-options.png)
+![XmlScriptInterpreter](./SetupStepsImages/ODBC-MariaDB-4-options.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB-5-ssloptions.png)
+![XmlScriptInterpreter](./SetupStepsImages/ODBC-MariaDB-5-ssloptions.png)
 
-![XmlScriptInterpreter](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/ODBC-MariaDB-6-settings.png)
+![XmlScriptInterpreter](./SetupStepsImages/ODBC-MariaDB-6-settings.png)
 
 
 Alternative ways of connecting are possible, only a valid connectionstring needs to be provided. The main script has a inifile section for it.
@@ -59,17 +59,17 @@ The scripts shows in one of the report tabs what parts specifications are read. 
 * Adding part parameters (text or nominal value)
 
 I will show how to make categories, which can be used to test with a E-Series BOM file. The end result looks like this:
-![PartKeeprResistorsReport](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/PartKeeprResistorsReport.png)
+![PartKeeprResistorsReport](./SetupStepsImages/PartKeeprResistorsReport.png)
 
 Some categories have a functional ini-file like description, which are below:
 
-![PartKeeprCategoryElco](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/PartKeeprCategoryElco.png)
+![PartKeeprCategoryElco](./SetupStepsImages/PartKeeprCategoryElco.png)
 
-![PartKeeprCategoryCeramic](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/PartKeeprCategoryCeramic.png)
+![PartKeeprCategoryCeramic](./SetupStepsImages/PartKeeprCategoryCeramic.png)
 
-![PartKeeprCategoryZenerdiode](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/PartKeeprCategoryZenerdiode.png)
+![PartKeeprCategoryZenerdiode](./SetupStepsImages/PartKeeprCategoryZenerdiode.png)
 
-![PartKeeprCategoryResistors](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/SetupStepsImages/PartKeeprCategoryResistors.png)
+![PartKeeprCategoryResistors](./SetupStepsImages/PartKeeprCategoryResistors.png)
 [Resistor] should be the first line in the description.
 
 ## Checking the E-series BOM
