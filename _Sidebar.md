@@ -8,5 +8,6 @@
     * [Footprints](./Setup-Footprints)
   * [Tasks](./Tasks)
     * [Add requested materials to a PartKeepr project](./Add-requested-materials-to-a-PartKeepr-project)
+    * [Determine optimal available combinations for replacement value](./Determine-optimal-available-combinations-for-replacement-value)
   * [XmlScriptInterpreter tool](./XmlScriptInterpreter)
   * [FAQ](./FAQ)
