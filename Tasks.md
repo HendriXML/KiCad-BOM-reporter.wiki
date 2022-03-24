@@ -18,7 +18,7 @@ Tasks that will need such an ID are: ChangeProjectParts.
 ## Add unmatched materials to Partkeeper categories
 Creates parts of the schema component listing that don't exist in PartKeepr yet. First the best category is determined. This is the category with the most matching parameters. ComponentKind matching is the only must, and it won't match a category with contradicting parameter values, eventhough "overriding" those could be possible. Then a part is created in this category, with all the missing part parameters. Values that are inherited from the category won't be "duplicated".
 
-## Add requested materials to PartKeepr project
+## Add requested materials to a PartKeepr project
 Adds or removes part to or from the project. New parts can be created when needed, just like with the action CreateUnmatchedParts.
 
 ## Update available material names in PartKeepr

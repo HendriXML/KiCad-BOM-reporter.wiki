@@ -7,6 +7,6 @@
     * [How component kinds are determined](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Setup-component-kinds)
     * [Footprints](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Setup-Footprints)
   * [Tasks](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Tasks)
-    * [Add requested materials to PartKeepr project](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Add-requested-materials-to-PartKeepr-project)
+    * [Add requested materials to a PartKeepr project](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Add-requested-materials-to-a-PartKeepr-project)
   * [XmlScriptInterpreter tool](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/XmlScriptInterpreter)
   * [FAQ](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/FAQ)
