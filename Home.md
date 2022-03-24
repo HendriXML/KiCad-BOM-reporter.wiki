@@ -28,7 +28,7 @@ Within classes it is possible to have different [component kinds](https://github
 
 ## Collecting schema component specifications
 The component kind (and corresponding component class) of a schema component is mostly determined by its library identifier (Device:R for example).
-Resistance, capacitance, inductance, zenervoltage values are parsed from the value field. Different formats are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values are formatted.
+Resistance, capacitance, inductance, zenervoltage values are parsed from the value field. Different formats are possible, values are stored and matched by binary coded decimals values. This means it doesn't matter how values are formatted.
 Parameters can also originate from default values, like a 250mW powerrating of normal resistors.
 These values can be overruled by adding them as extra fields.
 
@@ -49,8 +49,8 @@ Technology=metal film
 Tolerance=2%
 ```
 
-Resistance, capacitance, inductance, zenervoltage values are parsed from the component name. Different notations are possible, values are stored and matched by scaled integer values. This means it doesn't matter how values initially where formatted when matching them.
-Requirements can also originate from category values, like a 250mW powerrating of normal resistors .
+Resistance, capacitance, inductance, zenervoltage values are parsed from the component name. Different notations are possible, values are also stored and matched by binary coded decimals values. This means it doesn't matter how values initially where formatted when matching them.
+Requirements can also originate from category values, like a 250 mW powerrating of normal resistors .
 These values can be overruled by adding them as extra Part Parameters. Text parameters and numeric parameters are both supported. From a numeric parameter the nominal value, the prefix and the unit are used to create a text value, which is processed the standard way.
 
 After [schema component and stock component matching](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Schema-component-and-stock-component-matching) the stockparts and the locations where to find them are reported.
