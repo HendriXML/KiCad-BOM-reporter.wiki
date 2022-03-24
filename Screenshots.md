@@ -1,31 +1,31 @@
 # Screenshots
 
 ## Report example
-![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/BOM.png)
+![BOM](./Images/BOM.png)
 
 ## Report example explained
-![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/BOM%20explained.png)
+![BOM](./Images/BOM%20explained.png)
 
 ## Schema designators
-![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/DesignatorsReport.png)
+![BOM](./Images/DesignatorsReport.png)
 
 ## PartKeepr project mutations
-![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/ProjectListTasks.png)
+![BOM](./Images/ProjectListTasks.png)
 
 ## PartKeepr project result
-![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/ProjectListPartKeepr.png)
+![BOM](./Images/ProjectListPartKeepr.png)
 
 ## Enhanced specifications
-![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/EnhancedSpecification.png)
+![BOM](./Images/EnhancedSpecification.png)
 
 ## Update descriptions
-![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/UpdateDescriptions.png)
+![BOM](./Images/UpdateDescriptions.png)
 
 ## Create new parts and add them to the project in one step
-![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/CreatePartsProjectList.png)
+![BOM](./Images/CreatePartsProjectList.png)
 
 ## Match footprints
-![BOM](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/Bom%20report%20-%20footprints.png)
+![BOM](./Images/Bom%20report%20-%20footprints.png)
 
 ## Simlulate combinations to get the best match for a replacement value
-![Combining resistors](https://github.com/HendriXML/KiCad-BOM-reporter/wiki/Images/CombiningResistors.png)
+![Combining resistors](./Images/CombiningResistors.png)
