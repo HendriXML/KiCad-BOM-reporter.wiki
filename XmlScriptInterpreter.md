@@ -82,11 +82,11 @@ Wraps every executable unit with a context reporting one, so a stacktrace can be
 BomFilename <filename>
 
 Unattended <tasks>
-  Task: Bom, BomEEVBlog, BomDokuWiki, BomDesignators, BomOrderPicking, Stock, StorageLocations, PartKeeprProjects
+  tasks: Bom, BomEEVBlog, BomDokuWiki, BomDesignators, BomOrderPicking, Stock, StorageLocations, PartKeeprProjects
 HideSpecs <specs>
-   Specs: ESerieOfValue, ResistorMaxAmpVolt, ZenerDiodeMaxAmp, Footprint
-SheetInfo <Details>
-   Details: None|Root|All
+   specs: ESerieOfValue, ResistorMaxAmpVolt, ZenerDiodeMaxAmp, Footprint
+SheetInfo <details>
+   details: None|Root|All
 ```
 
 
