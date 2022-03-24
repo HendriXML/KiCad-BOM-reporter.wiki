@@ -58,7 +58,7 @@ This shows a copy of the script config section, or the loaded ini file from the 
 Inif-file settings can be set here before the script is executed. These are accessible via a ConfigInifile function. Changed settings won’t be saved in the script file. Permanent changes must be done in the scriptfile itself.
 
 ### Task selection - tab
-When this tab is activated, the user has the possibility to select task which will be executed. Tasks (or category like tasks) may have required sub tasks, which will be selected also.
+When this tab is activated, the user has the possibility to select (sub)tasks which will be executed. Tasks (or category like tasks) may have required sub tasks, which will be selected also.
 
 ## Command line options
 ```
@@ -72,7 +72,6 @@ Options:
 /CloseOnTerminate
 /ShutDownOnTerminate
 /StackInfo
-Version > 6.5:
 /ActivateReportTarget <report target>
 ```
 ### Option /StackInfo
@@ -81,14 +80,13 @@ Wraps every executable unit with a context reporting one, so a stacktrace can be
 ### Option /Var
 ```
 BomFilename <filename>
-```
 
-Version > 2.0
-```
 Unattended <tasks>
   Task: Bom, BomEEVBlog, BomDokuWiki, BomDesignators, BomOrderPicking, Stock, StorageLocations, PartKeeprProjects
 HideSpecs <specs>
    Specs: ESerieOfValue, ResistorMaxAmpVolt, ZenerDiodeMaxAmp, Footprint
+SheetInfo <Details>
+   Details: None|Root|All
 ```
 
 
