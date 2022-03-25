@@ -24,7 +24,7 @@ These differences are implemented by the following specification classes:
 * Integrated circuits
 * Generic components
 
-Within classes it is possible to have different [component kinds](./Setup-componentkinds), like unipolar and bipolar capacitors. 
+Within classes it is possible to have different [component kinds](./Setup-component-kinds), like unipolar and bipolar capacitors. 
 
 ## Collecting schema component specifications
 The component kind (and corresponding component class) of a schema component is mostly determined by its library identifier (Device:R for example).
