@@ -1,5 +1,5 @@
 # Export to PartKeepr project
-In the config section of the tool it required to set the id of an existing project.
+In the config section of the tool it is required to set the id of an existing project.
 ```
 [Database.References.ExportProjectID]
 ID = -1
