@@ -32,10 +32,10 @@ The configurations that are simulated:
 
 There're options that can alter the process:
   * With UseStock=No|MatchOnly in section [ComponentCombinations.Stock]
-    * Selecting this a different source of available values could be provided: Source=None|InputTab|TextFile in section [ElectronicsTasks.ComponentCombinations.Init]
+    * Selecting these options a different source of available values could be provided: Source=None|InputTab|TextFile in section [ElectronicsTasks.ComponentCombinations.Init]
       * None: simulation needs to be done using e-series
       * InputTab: available values are taken from the interpreters application input tabsheet
       * TextFile: available values are taken from the file: Filename= in section [ElectronicsTasks.AvailableValues.TextFile]
   * With UseESeries=1 in section [ElectronicsTasks.CombinationParameters] simulation is done with a several decades of e-serie values. 
     * MaxESerie=E1|E3|E6|E12|E24|E48|E96|E192 in [ElectronicsTasks.CombinationParameters] can limit the max used e-serie
-    * Available values are used to discard unavailable e-serie values
+    * Available values (when supplied) are used to discard unavailable e-serie values
